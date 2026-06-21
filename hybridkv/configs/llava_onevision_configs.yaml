@@ -1,0 +1,19 @@
+## Llava-OneVision Configurations
+
+llava-ov-7b:
+    model_name: llava-ov
+    model_dir: llava-hf/llava-onevision-qwen2-7b-ov-hf
+    gen_kwargs:
+        max_new_tokens: 512
+        min_new_tokens: 1
+        do_sample: false
+        temperature: 0.0
+        top_p: null
+        num_beams: 1
+    max_context_len: 32768
+    n_tokens_per_image: 256
+    max_pixels: 1605632
+    min_pixels: 7168  # 256 * 28
+    system_prompt: "You are a helpful assistant."
+    attn_implementation: flash_attention_2
+    method: full

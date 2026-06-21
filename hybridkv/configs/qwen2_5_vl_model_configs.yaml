@@ -1,0 +1,58 @@
+## Qwen2.5 VL Model Configurations
+
+# Qwen2.5-VL-3B-Instruct
+qwen2.5-vl-3b:
+    model_name: qwen2.5-vl
+    model_dir: Qwen/Qwen2.5-VL-3B-Instruct
+    gen_kwargs:
+        max_new_tokens: 512
+        min_new_tokens: 1
+        do_sample: false
+        temperature: 0.0
+        top_p: null
+        num_beams: 1
+    max_context_len: 32768
+    n_tokens_per_image: 256
+    max_pixels: 1605632
+    min_pixels: 7168  # 256 * 28
+    system_prompt: "You are a helpful assistant."
+    attn_implementation: flash_attention_2
+    method: full
+
+# Qwen2.5-VL-7B-Instruct  
+qwen2.5-vl-7b:
+    model_name: qwen2.5-vl
+    model_dir: Qwen/Qwen2.5-VL-7B-Instruct
+    gen_kwargs:
+        max_new_tokens: 512
+        min_new_tokens: 1
+        do_sample: false
+        temperature: 0.0
+        top_p: null
+        num_beams: 1
+    max_context_len: 32768
+    n_tokens_per_image: 256
+    max_pixels: 1605632
+    min_pixels: 7168  # 256 * 28
+    system_prompt: "You are a helpful assistant."
+    attn_implementation: flash_attention_2
+    method: full
+
+# Qwen2.5-VL-72B-Instruct
+qwen2.5-vl-72b:
+    model_name: qwen2.5-vl
+    model_dir: Qwen/Qwen2.5-VL-72B-Instruct
+    gen_kwargs:
+        max_new_tokens: 512
+        min_new_tokens: 1
+        do_sample: false
+        temperature: 0.0
+        top_p: null
+        num_beams: 1
+    max_context_len: 32768
+    n_tokens_per_image: 256
+    max_pixels: 1605632
+    min_pixels: 7168  # 256 * 28
+    system_prompt: "You are a helpful assistant."
+    attn_implementation: flash_attention_2
+    method: full
